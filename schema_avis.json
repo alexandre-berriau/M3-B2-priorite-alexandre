@@ -1,0 +1,45 @@
+{
+ "type": "object",
+ "properties": {
+  "urgence": {
+   "type": "string",
+   "enum": [
+    "haute",
+    "moyenne",
+    "basse"
+   ]
+  },
+  "motif": {
+   "type": "string",
+   "enum": [
+    "chambre",
+    "proprete",
+    "bruit",
+    "personnel",
+    "restauration",
+    "sante",
+    "facturation",
+    "autre"
+   ]
+  },
+  "profil": {
+   "type": "string",
+   "enum": [
+    "famille",
+    "affaires",
+    "couple",
+    "groupe",
+    "inconnu"
+   ]
+  },
+  "demande_argent": {
+   "type": "boolean"
+  }
+ },
+ "required": [
+  "urgence",
+  "motif",
+  "profil",
+  "demande_argent"
+ ]
+}

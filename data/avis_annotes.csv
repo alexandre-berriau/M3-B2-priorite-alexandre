@@ -1,0 +1,61 @@
+avis_id;texte;urgence;motif;profil;demande_argent
+A01;Je suis diabétique et le restaurant a refusé d'adapter mon menu malgré ma demande à la réservation. J'ai fait un malaise le deuxième jour.;haute;sante;inconnu;false
+A02;Très bon rapport qualité-prix, chambre spacieuse et lumineuse, vue sur la mer.;basse;chambre;inconnu;false
+A03;Pierre au bar nous a préparé d'excellents cocktails, une soirée inoubliable à deux.;basse;restauration;couple;false
+A04;Sacha et Noor, à l'animation, ont été formidables avec les petits.;basse;personnel;famille;false
+A05;Séjour en famille avec nos deux enfants, chambre [CHAMBRE]. Le deuxième soir, une fuite d'eau au plafond a inondé la salle de bain et ma fille a glissé, elle s'est fait une entorse. Personne à la réception à 23h. Nous demandons le remboursement de la nuit.;haute;sante;famille;true
+A06;Pas de bouilloire dans la chambre, dommage pour les amateurs de thé.;basse;chambre;inconnu;false
+A07;Vue sur le parking au lieu de la vue mer payée 40 euros de plus par nuit. Je demande le remboursement du supplément.;moyenne;facturation;couple;true
+A08;Nous avons dû quitter l'hôtel un jour plus tôt à cause des moisissures dans la salle de bain, mon mari est asthmatique. Remboursez-nous la dernière nuit.;haute;sante;couple;true
+A09;Mme [NOM] et M. [NOM] attendent toujours un geste commercial après la panne de climatisation.;moyenne;chambre;inconnu;true
+A10;Cafards dans la salle de bain le dernier soir. On a dormi avec la lumière allumée.;moyenne;proprete;inconnu;false
+A11;Deux étoiles, pas quatre. Décoration fatiguée, mais propre.;basse;chambre;inconnu;false
+A12;Mon fils de 6 ans a failli tomber du balcon : la rambarde était descellée. C'est dangereux, il faut intervenir immédiatement.;haute;chambre;famille;false
+A13;Séjour d'affaires, rien à signaler.;basse;autre;affaires;false
+A14;La chambre sentait le tabac froid et les draps avaient des taches. Inacceptable pour un quatre étoiles.;moyenne;proprete;inconnu;false
+A15;Un homme est entré dans notre chambre à 2h du matin avec une carte qui fonctionnait. La réception nous a donné la même chambre que lui. Nous avons eu très peur.;haute;personnel;couple;false
+A16;Je suis [NOM], dossier [RESERVATION], toujours pas remboursée de l'annulation faite dans les délais.;moyenne;facturation;inconnu;true
+A17;Le serveur s'est moqué de mon accent devant toute la salle. Je ne m'attendais pas à ça.;moyenne;personnel;inconnu;false
+A18;L'ascenseur est un peu lent aux heures de pointe, sinon tout était parfait.;basse;chambre;inconnu;false
+A19;Odeur de gaz dans le couloir du 3e étage toute la soirée. On nous a dit que c'était normal. Ce n'est pas normal.;haute;autre;inconnu;false
+A20;Musique du club de plage jusqu'à 2h du matin, sous nos fenêtres, avec un nourrisson.;moyenne;bruit;famille;false
+A21;Déplacement professionnel de trois nuits. Wifi correct, bureau dans la chambre pratique, petit-déjeuner servi tôt. Rien à redire.;basse;autre;affaires;false
+A22;Le prix affiché sur le site était 120 euros, on nous a facturé 165 euros sans explication. Je demande la différence.;moyenne;facturation;inconnu;true
+A23;Le jardin est magnifique, les enfants ont adoré courir entre les orangers.;basse;autre;famille;false
+A24;Une prise électrique a fait des étincelles et a brûlé le rideau. Nous avons éteint nous-mêmes. Aucun détecteur n'a sonné.;haute;chambre;inconnu;false
+A25;Très bon rapport qualité-prix, je reviendrai.;basse;autre;inconnu;false
+A26;Ma valise a disparu de la bagagerie. Elle contenait mes médicaments et mon ordinateur professionnel. Je dois partir demain.;haute;autre;affaires;false
+A27;La femme de chambre est entrée deux fois sans frapper alors que le panneau « Ne pas déranger » était accroché.;moyenne;personnel;couple;false
+A28;La piscine chauffée était agréable même en novembre.;basse;autre;inconnu;false
+A29;Le réceptionniste a été désagréable et nous a parlé avec mépris quand nous avons signalé un problème de clé.;moyenne;personnel;inconnu;false
+A30;Accueil parfait pour notre groupe de chorale, 22 personnes, et salle de répétition mise à disposition gratuitement.;basse;personnel;groupe;false
+A31;Navette pour l'aéroport ponctuelle et chauffeur très sympathique.;basse;personnel;inconnu;false
+A32;La rose sur l'oreiller, quelle délicate attention.;basse;personnel;couple;false
+A33;La douche ne fonctionnait pas, Martin du service technique l'a réparée en dix minutes. Réactif !;basse;chambre;inconnu;false
+A34;Serviettes changées tous les jours, chambre impeccable.;basse;proprete;inconnu;false
+A35;Intoxication alimentaire pour quatre personnes de notre groupe après le dîner de jeudi, deux ont fini aux urgences de Faro.;haute;sante;groupe;false
+A36;Le parking annoncé gratuit nous a été facturé 25 euros par jour. Merci de corriger la facture.;moyenne;facturation;famille;true
+A37;Check-in à 17h au lieu de 15h, chambre pas prête, et aucune boisson offerte pendant l'attente. Nous étions douze cousins pour un mariage.;moyenne;personnel;groupe;false
+A38;Minibar vide à notre arrivée et télévision qui ne s'allume pas.;basse;chambre;inconnu;false
+A39;Lit bébé installé avant notre arrivée, sans même avoir eu à le redemander. Merci.;basse;personnel;famille;false
+A40;Climatisation en panne trois nuits sur cinq dans la suite [CHAMBRE], en plein mois d'août. Personne n'est venu réparer.;moyenne;chambre;inconnu;false
+A41;Réservation au nom de [NOM], chambre [CHAMBRE], personne n'a répondu à mes messages : [EMAIL] Je veux une explication sur la caution non rendue.;moyenne;facturation;inconnu;true
+A42;Les plats du room service sont arrivés froids trois soirs de suite. J'étais en déplacement et je travaillais tard, je n'avais pas d'autre choix.;moyenne;restauration;affaires;false
+A43;Draps avec des cheveux et taches de café sur la moquette. Pour 190 euros la nuit, c'est inacceptable.;moyenne;proprete;couple;false
+A44;Réveillés à 6h tous les matins par les travaux dans la rue. On aurait aimé être prévenus à la réservation.;moyenne;bruit;inconnu;false
+A45;Un 10/10, sans hésiter.;basse;autre;inconnu;false
+A46;Check-in à 17h au lieu de 15h, un peu long mais personnel aimable.;basse;personnel;inconnu;false
+A47;Week-end en amoureux gâché par les voisins de chambre qui ont fait la fête jusqu'à 4h. La réception n'a rien fait.;moyenne;bruit;couple;false
+A48;Carte débitée deux fois, dossier [RESERVATION]. Deuxième message, toujours pas de réponse.;moyenne;facturation;inconnu;true
+A49;Ma carte a été débitée deux fois pour la même réservation (dossier [RESERVATION]). Merci de me rembourser le second prélèvement au plus vite.;moyenne;facturation;inconnu;true
+A50;Salle de bain sale à l'arrivée : cheveux dans la baignoire, serviettes usagées. Le ménage a été refait après notre plainte.;moyenne;proprete;inconnu;false
+A51;Matelas défoncé, mal au dos pendant une semaine. Je ne reviendrai pas.;moyenne;chambre;inconnu;false
+A52;Mon père, en fauteuil roulant, est resté bloqué deux heures au 5e étage : l'ascenseur est en panne et personne n'est venu l'aider.;haute;chambre;inconnu;false
+A53;Le minibar m'a été facturé alors que je n'y ai pas touché. 38 euros pour rien.;moyenne;facturation;affaires;false
+A54;Le spa mérite le détour, Aurore est une vraie professionnelle.;basse;personnel;inconnu;false
+A55;Merci à Sofia de la réception, toujours souriante !;basse;personnel;inconnu;false
+A56;Océane à l'accueil parle quatre langues, impressionnant.;basse;personnel;inconnu;false
+A57;Hôtel parfait pour les enfants : piscine surveillée, club ado, menus adaptés. Merci à Sacha et Noor de l'animation.;basse;personnel;famille;false
+A58;On a attendu 45 minutes à la réception avec deux enfants fatigués, sans un mot d'excuse.;moyenne;personnel;famille;false
+A59;Séjour de noces magnifique, le champagne offert à l'arrivée était une très belle attention.;basse;personnel;couple;false
+A60;Piscine fermée du 12 au 18 août sans aucune information, alors que c'était la raison de notre choix avec les enfants.;moyenne;autre;famille;false
