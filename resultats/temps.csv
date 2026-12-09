@@ -1,0 +1,12 @@
+mesure;secondes;remarque
+Olala : chargement du serveur;2.56;6,9 Go, une seule fois
+Olala v3 : 1er avis;5.41;cache de prompt vide
+Olala v3 : avis suivants;1.89;consigne déjà en cache
+Olala : 5 avis les plus courts;1.76;41 caractères
+Olala : 5 avis les plus longs;1.94;171 caractères
+Kev : chargement du serveur;2.55;4,5 Go
+Kev : 4 questions;6.77;une passe avant par question
+Kev : 1 seule question;1.95;urgence seule
+Kev : -t 4;9.54;8 cœurs physiques, 16 logiques
+Kev : -t 8;6.93;8 cœurs physiques, 16 logiques
+Kev : -t 16;5.49;8 cœurs physiques, 16 logiques
